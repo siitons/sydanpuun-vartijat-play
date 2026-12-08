@@ -1,0 +1,478 @@
+{
+  "densities": [
+    {
+      "scale": 1,
+      "atlases": [
+        {
+          "key": "env",
+          "webp": "1x/env.webp",
+          "png": "1x/env.png",
+          "json": "1x/env.json"
+        },
+        {
+          "key": "unit",
+          "webp": "1x/unit.webp",
+          "png": "1x/unit.png",
+          "json": "1x/unit.json"
+        },
+        {
+          "key": "enemy",
+          "webp": "1x/enemy.webp",
+          "png": "1x/enemy.png",
+          "json": "1x/enemy.json"
+        },
+        {
+          "key": "boss",
+          "webp": "1x/boss.webp",
+          "png": "1x/boss.png",
+          "json": "1x/boss.json"
+        },
+        {
+          "key": "fx",
+          "webp": "1x/fx.webp",
+          "png": "1x/fx.png",
+          "json": "1x/fx.json"
+        },
+        {
+          "key": "ui",
+          "webp": "1x/ui.webp",
+          "png": "1x/ui.png",
+          "json": "1x/ui.json"
+        }
+      ],
+      "images": [
+        {
+          "key": "bg.battle",
+          "webp": "1x/bg-battle.webp",
+          "png": "1x/bg-battle.png"
+        },
+        {
+          "key": "bg.hub",
+          "webp": "1x/bg-hub.webp",
+          "png": "1x/bg-hub.png"
+        },
+        {
+          "key": "env.path.overlay",
+          "webp": "1x/env-path-overlay.webp",
+          "png": "1x/env-path-overlay.png"
+        }
+      ]
+    },
+    {
+      "scale": 2,
+      "atlases": [
+        {
+          "key": "env",
+          "webp": "2x/env.webp",
+          "png": "2x/env.png",
+          "json": "2x/env.json"
+        },
+        {
+          "key": "env-2",
+          "webp": "2x/env-2.webp",
+          "png": "2x/env-2.png",
+          "json": "2x/env-2.json"
+        },
+        {
+          "key": "env-3",
+          "webp": "2x/env-3.webp",
+          "png": "2x/env-3.png",
+          "json": "2x/env-3.json"
+        },
+        {
+          "key": "unit",
+          "webp": "2x/unit.webp",
+          "png": "2x/unit.png",
+          "json": "2x/unit.json"
+        },
+        {
+          "key": "enemy",
+          "webp": "2x/enemy.webp",
+          "png": "2x/enemy.png",
+          "json": "2x/enemy.json"
+        },
+        {
+          "key": "boss",
+          "webp": "2x/boss.webp",
+          "png": "2x/boss.png",
+          "json": "2x/boss.json"
+        },
+        {
+          "key": "fx",
+          "webp": "2x/fx.webp",
+          "png": "2x/fx.png",
+          "json": "2x/fx.json"
+        },
+        {
+          "key": "ui",
+          "webp": "2x/ui.webp",
+          "png": "2x/ui.png",
+          "json": "2x/ui.json"
+        }
+      ],
+      "images": [
+        {
+          "key": "bg.battle",
+          "webp": "2x/bg-battle.webp",
+          "png": "2x/bg-battle.png"
+        },
+        {
+          "key": "bg.hub",
+          "webp": "2x/bg-hub.webp",
+          "png": "2x/bg-hub.png"
+        },
+        {
+          "key": "env.path.overlay",
+          "webp": "2x/env-path-overlay.webp",
+          "png": "2x/env-path-overlay.png"
+        }
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "key": "bg.battle",
+      "atlas": null,
+      "width": 1080,
+      "height": 1920,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "insets": null
+    },
+    {
+      "key": "bg.hub",
+      "atlas": null,
+      "width": 1080,
+      "height": 1920,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "insets": null
+    },
+    {
+      "key": "env.path.overlay",
+      "atlas": null,
+      "width": 1080,
+      "height": 1600,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "insets": null
+    },
+    {
+      "key": "env.heartwood.1",
+      "atlas": "env-3",
+      "width": 420,
+      "height": 560,
+      "anchorX": 0.5,
+      "anchorY": 0.92,
+      "insets": null
+    },
+    {
+      "key": "env.heartwood.2",
+      "atlas": "env-2",
+      "width": 440,
+      "height": 580,
+      "anchorX": 0.5,
+      "anchorY": 0.92,
+      "insets": null
+    },
+    {
+      "key": "env.heartwood.3",
+      "atlas": "env-2",
+      "width": 460,
+      "height": 600,
+      "anchorX": 0.5,
+      "anchorY": 0.92,
+      "insets": null
+    },
+    {
+      "key": "env.heartwood.4",
+      "atlas": "env",
+      "width": 480,
+      "height": 620,
+      "anchorX": 0.5,
+      "anchorY": 0.92,
+      "insets": null
+    },
+    {
+      "key": "env.heartwood.5",
+      "atlas": "env",
+      "width": 500,
+      "height": 640,
+      "anchorX": 0.5,
+      "anchorY": 0.92,
+      "insets": null
+    },
+    {
+      "key": "env.heartwood.damaged",
+      "atlas": "env-3",
+      "width": 420,
+      "height": 560,
+      "anchorX": 0.5,
+      "anchorY": 0.92,
+      "insets": null
+    },
+    {
+      "key": "unit.neulasjousi.1",
+      "atlas": "unit",
+      "width": 168,
+      "height": 196,
+      "anchorX": 0.5,
+      "anchorY": 0.78,
+      "insets": null
+    },
+    {
+      "key": "unit.neulasjousi.2",
+      "atlas": "unit",
+      "width": 176,
+      "height": 204,
+      "anchorX": 0.5,
+      "anchorY": 0.78,
+      "insets": null
+    },
+    {
+      "key": "unit.neulasjousi.3",
+      "atlas": "unit",
+      "width": 188,
+      "height": 216,
+      "anchorX": 0.5,
+      "anchorY": 0.78,
+      "insets": null
+    },
+    {
+      "key": "unit.kapykranaatti.1",
+      "atlas": "unit",
+      "width": 168,
+      "height": 196,
+      "anchorX": 0.5,
+      "anchorY": 0.78,
+      "insets": null
+    },
+    {
+      "key": "unit.kapykranaatti.2",
+      "atlas": "unit",
+      "width": 176,
+      "height": 204,
+      "anchorX": 0.5,
+      "anchorY": 0.78,
+      "insets": null
+    },
+    {
+      "key": "unit.kapykranaatti.3",
+      "atlas": "unit",
+      "width": 188,
+      "height": 216,
+      "anchorX": 0.5,
+      "anchorY": 0.78,
+      "insets": null
+    },
+    {
+      "key": "unit.kastelyhty.1",
+      "atlas": "unit",
+      "width": 168,
+      "height": 196,
+      "anchorX": 0.5,
+      "anchorY": 0.78,
+      "insets": null
+    },
+    {
+      "key": "unit.kastelyhty.2",
+      "atlas": "unit",
+      "width": 176,
+      "height": 204,
+      "anchorX": 0.5,
+      "anchorY": 0.78,
+      "insets": null
+    },
+    {
+      "key": "unit.kastelyhty.3",
+      "atlas": "unit",
+      "width": 188,
+      "height": 216,
+      "anchorX": 0.5,
+      "anchorY": 0.78,
+      "insets": null
+    },
+    {
+      "key": "enemy.kaarnamato",
+      "atlas": "enemy",
+      "width": 140,
+      "height": 80,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "insets": null
+    },
+    {
+      "key": "enemy.tuhkakiitaja",
+      "atlas": "enemy",
+      "width": 120,
+      "height": 72,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "insets": null
+    },
+    {
+      "key": "enemy.lahokilpi",
+      "atlas": "enemy",
+      "width": 150,
+      "height": 110,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "insets": null
+    },
+    {
+      "key": "enemy.juurilahon_kuningas",
+      "atlas": "boss",
+      "width": 280,
+      "height": 280,
+      "anchorX": 0.5,
+      "anchorY": 0.55,
+      "insets": null
+    },
+    {
+      "key": "enemy.juurilahon_kuningas.rage",
+      "atlas": "boss",
+      "width": 300,
+      "height": 300,
+      "anchorX": 0.5,
+      "anchorY": 0.55,
+      "insets": null
+    },
+    {
+      "key": "fx.projectile.neulasjousi",
+      "atlas": "fx",
+      "width": 64,
+      "height": 24,
+      "anchorX": 0.2,
+      "anchorY": 0.5,
+      "insets": null
+    },
+    {
+      "key": "fx.projectile.kapykranaatti",
+      "atlas": "fx",
+      "width": 48,
+      "height": 48,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "insets": null
+    },
+    {
+      "key": "fx.projectile.kastelyhty",
+      "atlas": "fx",
+      "width": 48,
+      "height": 48,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "insets": null
+    },
+    {
+      "key": "fx.merge.glow",
+      "atlas": "fx",
+      "width": 200,
+      "height": 200,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "insets": null
+    },
+    {
+      "key": "fx.pip.on",
+      "atlas": "fx",
+      "width": 20,
+      "height": 20,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "insets": null
+    },
+    {
+      "key": "fx.pip.off",
+      "atlas": "fx",
+      "width": 20,
+      "height": 20,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "insets": null
+    },
+    {
+      "key": "ui.panel",
+      "atlas": "ui",
+      "width": 128,
+      "height": 128,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "insets": {
+        "left": 23,
+        "right": 23,
+        "top": 23,
+        "bottom": 23
+      }
+    },
+    {
+      "key": "ui.button",
+      "atlas": "ui",
+      "width": 128,
+      "height": 128,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "insets": {
+        "left": 23,
+        "right": 23,
+        "top": 23,
+        "bottom": 23
+      }
+    },
+    {
+      "key": "ui.button.primary",
+      "atlas": "ui",
+      "width": 128,
+      "height": 128,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "insets": {
+        "left": 23,
+        "right": 23,
+        "top": 23,
+        "bottom": 23
+      }
+    },
+    {
+      "key": "ui.card.frame",
+      "atlas": "ui",
+      "width": 160,
+      "height": 220,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "insets": {
+        "left": 29,
+        "right": 29,
+        "top": 40,
+        "bottom": 40
+      }
+    },
+    {
+      "key": "ui.icon.valopisarat",
+      "atlas": "ui",
+      "width": 72,
+      "height": 72,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "insets": null
+    },
+    {
+      "key": "ui.icon.seeds",
+      "atlas": "ui",
+      "width": 72,
+      "height": 72,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "insets": null
+    },
+    {
+      "key": "ui.icon.hp",
+      "atlas": "ui",
+      "width": 72,
+      "height": 72,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "insets": null
+    }
+  ]
+}
