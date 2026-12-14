@@ -293,6 +293,33 @@
       "insets": null
     },
     {
+      "key": "unit.tammivasara.1",
+      "atlas": "unit",
+      "width": 168,
+      "height": 196,
+      "anchorX": 0.5,
+      "anchorY": 0.78,
+      "insets": null
+    },
+    {
+      "key": "unit.tammivasara.2",
+      "atlas": "unit",
+      "width": 176,
+      "height": 204,
+      "anchorX": 0.5,
+      "anchorY": 0.78,
+      "insets": null
+    },
+    {
+      "key": "unit.tammivasara.3",
+      "atlas": "unit",
+      "width": 188,
+      "height": 216,
+      "anchorX": 0.5,
+      "anchorY": 0.78,
+      "insets": null
+    },
+    {
       "key": "enemy.kaarnamato",
       "atlas": "enemy",
       "width": 140,
